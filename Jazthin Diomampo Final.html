@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jazthin Diomampo - Web Designer</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            min-height: 80vh;
+        }
+        .hero-text {
+            flex: 1;
+            padding: 20px;
+        }
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .hero-img {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-img img {
+            width: 70%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        section {
+            display: none;
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        .service-item {
+            background: white;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .service-item h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+    <script>
+        function showSection(id) {
+            document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
+            document.getElementById(id).style.display = "block";
+            document.getElementById(id).scrollIntoView({behavior: "smooth"});
+        }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a onclick="showSection('about')">About</a>
+        <a onclick="showSection('services')">Services</a>
+        <a onclick="showSection('portfolio')">Portfolio</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <div class="hero-text">
+            <h1>Jazthin Diomampo</h1>
+            <p><strong>Web Designer</strong><br>
+            I design modern, responsive, and user-friendly websites that help businesses and individuals 
+            establish a strong online presence. My focus is on clean design, smooth user experience, and 
+            practical solutions tailored to client needs.</p>
+        </div>
+        <div class="hero-img">
+            <!-- ✅ SELFIE.jpg in SAME folder -->
+            <img src="SELFIE.jpg" alt="Jazthin Diomampo"
+                 onerror="this.onerror=null; this.src='https://via.placeholder.com/400x500?text=No+Image';">
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I’m Jazthin Diomampo, a passionate web designer with experience in creating visually appealing 
+        and functional websites. I enjoy blending creativity with technical skills to deliver designs 
+        that not only look great but also perform well.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>My Services</h2>
+        <div class="service-item">
+            <h3>Responsive Website Design</h3>
+            <p>Websites that adapt seamlessly to desktops, tablets, and mobile devices for the best user experience.</p>
+        </div>
+        <div class="service-item">
+            <h3>Portfolio & Business Websites</h3>
+            <p>Professional sites to showcase your work or promote your business with a polished online presence.</p>
+        </div>
+        <div class="service-item">
+            <h3>UI/UX Design</h3>
+            <p>Clean and intuitive interfaces that make websites easy to navigate and enjoyable to use.</p>
+        </div>
+        <div class="service-item">
+            <h3>Website Redesign & Optimization</h3>
+            <p>Refreshing outdated sites with modern layouts and improving speed, performance, and usability.</p>
+        </div>
+        <div class="service-item">
+            <h3>Basic SEO Setup</h3>
+            <p>Optimizing your site structure and content to improve visibility on search engines.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <p>Coming soon: showcase of my latest projects and designs.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <strong>jazthindiomampo@gmail.com</strong></p>
+        <p>Phone: <strong>09561234567</strong></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Jazthin Diomampo | Web Designer
+    </footer>
+</body>
+</html>
